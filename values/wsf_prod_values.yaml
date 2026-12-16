@@ -6,7 +6,7 @@ ingress:
 replicaCount: 1
 image:
   repository: ghcr.io/jeremynevill/wakeboarduk
-  tag: sha-215c444
+  tag: sha-7c03c8c
 imagePullSecrets:
   - name: ghcr-login-secret
 
